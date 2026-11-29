@@ -35,7 +35,6 @@ How it works:
 The app is structured around an Object-Oriented class (mathquizs) to keep track of scores, question counts, and difficulties. Math problems are generated dynamically using random.randint(). Input is validated using a try-except block to catch non-numeric entries without crashing. Screen transitions are handled seamlessly inside a single window using a clear_frame() method that deletes old widgets before loading new ones.
 
 Tkinter Widgets & Tools Used:
-
 Tk: Creates and configures the main application window (1200x800).
 Frame: Serves as the primary container for holding and clearing UI pages.
 Label: Displays titles, question counts, dynamic math problems, and score results.
@@ -71,7 +70,6 @@ How it works:
 On startup, the app uses os.path.exists() to verify if studentsMark.txt exists, automatically creating a default dataset if missing. A calculate_grade() method sums coursework and exam marks to assign letter grades. Python's built-in max() and min() functions locate top and bottom performing students, while a dropdown menu allows instant lookup of individual student profiles.
 
 Tkinter Widgets & Tools Used:
-
 Tk: Creates the main application window (900x600) with a dark theme background.
 Frame: Organizes the UI into a left-side control panel and a right-side display area.
 Label: Displays panel headers, instructions, and section titles.
