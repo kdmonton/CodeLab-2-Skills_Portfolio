@@ -27,14 +27,18 @@ This repository contains three desktop applications built using Python and the *
     └── studentsMark.txt      # Text database containing student marks
 ```
 # Project Details & Tkinter Features
- 1. Math Quiz Application (01-MathsQuiz)
+🛠️ Project Details & Tkinter Features
+🎮 1. Math Quiz Application (01-MathsQuiz)
 What it does:
+
 A 10-question math test featuring addition and subtraction problems. Users can select from three difficulty levels (Easy, Moderate, and Advanced), receive real-time score tracking, and view final feedback based on their performance percentage.
 
 How it works:
+
 The app is structured around an Object-Oriented class (mathquizs) to keep track of scores, question counts, and difficulties. Math problems are generated dynamically using random.randint(). Input is validated using a try-except block to catch non-numeric entries without crashing. Screen transitions are handled seamlessly inside a single window using a clear_frame() method that deletes old widgets before loading new ones.
 
 Tkinter Widgets & Tools Used:
+
 Tk: Creates and configures the main application window (1200x800).
 Frame: Serves as the primary container for holding and clearing UI pages.
 Label: Displays titles, question counts, dynamic math problems, and score results.
@@ -43,12 +47,13 @@ Entry: Provides a center-aligned text box for the user to type numeric answers.
 messagebox: Displays a pop-up error dialog (showerror) when invalid input is submitted.
 font.Font: Customizes font families, sizes, and weights for titles and subheadings.
 pack(): Organizes all widgets vertically on the main container frame.
-
- 2. Alexa Joke Generator (02-AlexaJokes)
+😂 2. Alexa Joke Generator (02-AlexaJokes)
 What it does:
+
 An interactive "Dad Jokes" app. Clicking a button loads a random setup question into a styled text display. Clicking a second button reveals the punchline.
 
 How it works:
+
 The program reads an external data file (randomJokes.txt) using Python's open() function in read mode ('r'). It cleans the text and uses .split('?', 1) to separate the setup question from the answer. A global variable (current_joke) tracks the active joke across multiple button functions, while button state configurations (state='normal' and state='disabled') enforce the correct step-by-step user interaction.
 
 Tkinter Widgets & Tools Used:
@@ -61,15 +66,17 @@ Text: Displays multi-line joke text with word wrapping (wrap=WORD).
 .config(state=...): Dynamically enables or disables the punchline button to prevent accidental double-clicks.
 place(): Positions frames, buttons, and text areas at exact X and Y pixel coordinates.
 pack(): Fills the display frame with the central text box.
-
-3. Student Record Manager (03-StudentRecordManager)
+🎓 3. Student Record Manager (03-StudentRecordManager)
 What it does:
+
 An administrative dashboard that manages student grades. It totals coursework marks and exam scores, calculates overall percentages, assigns letter grades (A to F), and displays formatted student records.
 
 How it works:
+
 On startup, the app uses os.path.exists() to verify if studentsMark.txt exists, automatically creating a default dataset if missing. A calculate_grade() method sums coursework and exam marks to assign letter grades. Python's built-in max() and min() functions locate top and bottom performing students, while a dropdown menu allows instant lookup of individual student profiles.
 
 Tkinter Widgets & Tools Used:
+
 Tk: Creates the main application window (900x600) with a dark theme background.
 Frame: Organizes the UI into a left-side control panel and a right-side display area.
 Label: Displays panel headers, instructions, and section titles.
