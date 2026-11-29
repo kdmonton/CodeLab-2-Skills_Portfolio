@@ -1,0 +1,8 @@
+1,John Curry,20,25,30,75
+2,Sam Sturtivant,22,24,28,70
+3,Lee Scott,25,20,25,65
+4,Matt Thompson,18,22,27,80
+5,Ron Herrema,20,23,26,72
+6,Jake Hobbs,21,24,29,75
+7,Jo Hyde,19,21,26,70
+8,Gareth Southgate,22,20,25,65
