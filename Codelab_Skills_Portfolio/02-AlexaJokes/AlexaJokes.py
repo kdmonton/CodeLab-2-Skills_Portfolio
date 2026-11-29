@@ -2,6 +2,13 @@ from tkinter import *
 from tkinter import messagebox, filedialog
 import random
 
+"""
+Exercise 02: Alexa Joke Generator
+A procedural Tkinter app that loads jokes from an external text file and
+displays the setup and punchline on user interaction.
+Techniques: File read, string parsing (.split, .strip),
+global variables for shared state, dynamic widget state (normal/disabled).
+"""
 
 root = Tk()
 root.title('Alexa, tell me a Joke')
