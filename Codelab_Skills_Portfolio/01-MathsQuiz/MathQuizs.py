@@ -2,6 +2,14 @@ from tkinter import *
 from tkinter import messagebox, font
 import random
 
+"""
+Exercise 01: Math Quiz Application
+An object-oriented Tkinter quiz that generates 10 random arithmetic questions
+across three difficulty levels and tracks the user's score.
+Techniques: Classes, dynamic frame clearing, random.randint(),
+input validation via try-except, event-driven button commands.
+"""
+
 class mathquizs:
     # Initialize the main application window and variables
     def __init__(self, root):
