@@ -2,6 +2,13 @@ from tkinter import *
 from tkinter import messagebox
 import os
 
+"""
+Exercise 03: Student Record Manager
+A Tkinter desktop application that reads student data from a local text file,
+calculates percentage grades, and displays records on request.
+Techniques: Data persistence (os.path), grade calculation, max/min with lambdas,
+mixed geometry managers (grid + pack), OptionMenu binding, Scrollbar pairing.
+"""
 
 class Student_Record_Manager:
     def __init__(self, master):
